@@ -1,53 +1,50 @@
-# <img src="./assets/profile-banner.svg" alt="Fauzan Hari Ramdani" width="100%" />
-
-<!-- <h1 align="center">Fauzan Hari Ramdani</h1> -->
 <p align="center">
-  <!-- <strong>Rza</strong><br /> -->
-  ☕ Coding Enthusiast | 🎨 UI/UX 
+  <img src="./assets/banner.svg" alt="Fauzan Hari Ramdani, Software Engineer and UI/UX" width="100%" />
 </p>
 
 <p align="center">
-  <a href="p">Portfolio</a>
-  ·
-  <a href="p">LinkedIn</a>
-  ·
-  <a href="p">TikTok</a>
-  ·
-  <a href="contact me to:fauzanhari4@gmail.com">Email</a>
+  <img src="./assets/typing.svg" alt="Building full stack web applications, designing interfaces in Figma, and making internal tools" width="100%" />
 </p>
 
-## Tech Stack
+<h2><img src="./assets/icons/idcard.png" width="38" align="absmiddle" alt="" /> About Me</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-111827?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-111827?style=for-the-badge&logo=css&logoColor=1572B6" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/PHP-111827?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP" />
-  <img src="https://img.shields.io/badge/Laravel-111827?style=for-the-badge&logo=laravel&logoColor=FF2D20" alt="Laravel" />
-  <img src="https://img.shields.io/badge/Vue.js-111827?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D" alt="Vue.js" />
-  <img src="https://img.shields.io/badge/Nuxt-111827?style=for-the-badge&logo=nuxt&logoColor=00DC82" alt="Nuxt" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-111827?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Figma-111827?style=for-the-badge&logo=figma&logoColor=F24E1E" alt="Figma" />
-  <img src="https://img.shields.io/badge/draw.io-111827?style=for-the-badge&logo=diagramsdotnet&logoColor=F08705" alt="draw.io" />
-  <img src="https://img.shields.io/badge/MySQL-111827?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Git-111827?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
+  <img src="./assets/about.svg" alt="Full stack apps with Laravel, Vue.js, and Nuxt. UI/UX design in Figma. Internal tools focused on reliability and practical value." width="100%" />
 </p>
 
-## Currently Building
+<h2><img src="./assets/icons/layers.png" width="38" align="absmiddle" alt="" /> Tech Stack</h2>
 
-Full stack applications, and internal tools with a focus on reliability and practical value.
-
-## GitHub Statistics
-
-<p>
-  <img src="./assets/github-streak.svg" alt="GitHub contribution streak" width="100%" />
+<p align="center">
+  <img src="./assets/tech-stack.svg" alt="HTML5, CSS3, JavaScript, Vue.js, Nuxt, Tailwind CSS, PHP, Laravel, MySQL, Figma, draw.io, Git, GitHub, Claude Code, GPT, Antigravity" width="100%" />
 </p>
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fauzanhari/fauzanhari/output/puzzle-bobble-contribution-graph-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fauzanhari/fauzanhari/output/puzzle-bobble-contribution-graph.svg" />
-    <img src="https://raw.githubusercontent.com/fauzanhari/fauzanhari/output/puzzle-bobble-contribution-graph-dark.svg" alt="Puzzle Bobble-style contribution graph" width="100%" />
-  </picture>
+<h2><img src="./assets/icons/folder.png" width="38" align="absmiddle" alt="" /> Featured Projects</h2>
+
+<p align="center">
+  <a href="https://github.com/fauzanhari/Project-PBO2026"><img src="./assets/project-uno.svg" alt="UNO Game, a desktop card game built with Java Swing and MySQL" width="49%" /></a>
+  <a href="https://github.com/fauzanhari/Projectgroup-3"><img src="./assets/project-snake.svg" alt="Snake of Dimensions, a console snake game built with C++" width="49%" /></a>
+</p>
+
+<h2><img src="./assets/icons/blocks.png" width="38" align="absmiddle" alt="" /> GitHub Activity</h2>
+
+<p align="center">
+  <img src="./profile/streak.svg" alt="GitHub contribution streak" width="70%" />
+</p>
+
+<p align="center">
+  <img src="./profile/snake.svg" alt="Snake eating the GitHub contribution graph" width="100%" />
+</p>
+
+<h2><img src="./assets/icons/mail.png" width="38" align="absmiddle" alt="" /> Connect with Me</h2>
+
+<p align="center">
+  <img src="./assets/connect.svg" alt="Let's talk about your idea. Send me an email." width="100%" />
+</p>
+
+<p align="center">
+  <a href="mailto:fauzanhari4@gmail.com"><img src="./assets/connect/email.svg" alt="Email" width="120" /></a>
+  <a href="https://github.com/fauzanhari"><img src="./assets/connect/github.svg" alt="GitHub" width="120" /></a>
+  <!-- LINKEDIN: ganti USERNAME, lalu hapus tanda komentar di awal dan akhir baris ini. <a href="https://www.linkedin.com/in/USERNAME"><img src="./assets/connect/linkedin.svg" alt="LinkedIn" width="120" /></a> -->
+  <!-- TIKTOK: ganti USERNAME, lalu hapus tanda komentar di awal dan akhir baris ini. <a href="https://www.tiktok.com/@USERNAME"><img src="./assets/connect/tiktok.svg" alt="TikTok" width="120" /></a> -->
+  <!-- PORTFOLIO: ganti ALAMAT, lalu hapus tanda komentar di awal dan akhir baris ini. <a href="https://ALAMAT"><img src="./assets/connect/portfolio.svg" alt="Portfolio" width="120" /></a> -->
 </p>
